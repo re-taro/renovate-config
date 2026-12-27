@@ -21,8 +21,8 @@ importers:
         specifier: 0.1.3
         version: 0.1.3(eslint@9.39.5)
       re2:
-        specifier: 1.27.3
-        version: 1.27.3
+        specifier: 1.28.0
+        version: 1.28.0
       renovate:
         specifier: 39.264.1
         version: 39.264.1(encoding@0.1.13)(typanion@3.12.1)
@@ -2653,6 +2653,11 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
+  install-artifact-from-github@1.8.2:
+    resolution: {integrity: sha512-Uau887qUh80TQuPmIORq+gm8uCbe7ea5X+NprRX5jPkczi9PxooQ9Djp7GIOt8wBO1mtexcAwOBB9IlAwHGEhw==}
+    engines: {node: '>=18'}
+    hasBin: true
+
   ip-address@9.0.5:
     resolution: {integrity: sha512-zHtQzGojZXTwZTHQqra+ETKd4Sn3vgi7uBmlPoXVWZqYvuKmtI0l/VZTjqGmJY9x88GGOaZ9+G9ES8hC4T4X8g==}
     engines: {node: '>= 12'}
@@ -3465,8 +3470,8 @@ packages:
   re2@1.21.4:
     resolution: {integrity: sha512-MVIfXWJmsP28mRsSt8HeL750ifb8H5+oF2UDIxGaiJCr8fkMqhLZ7kcX9ADRk2dC8qeGKedB7UVYRfBVpEiLfA==}
 
-  re2@1.27.3:
-    resolution: {integrity: sha512-H9ikE0xGHDPINJcZR95zVGSnoBoxDCc1nArORNkdCngloaXaLdWw516yUXYhjx0Cwjq5niD8WgUCNOUniRrYoA==}
+  re2@1.28.0:
+    resolution: {integrity: sha512-C+p18zlpgLhGRUGoAgoZucSMn9NDISX/YBQt9ocy3Mb4UyNuIoAc4kK4t5lC/05IG4uOjmvr4/NFu8uty2YzlA==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   read-pkg-up@7.0.1:
@@ -7864,7 +7869,10 @@ snapshots:
 
   ini@5.0.0: {}
 
-  install-artifact-from-github@1.8.1: {}
+  install-artifact-from-github@1.8.1:
+    optional: true
+
+  install-artifact-from-github@1.8.2: {}
 
   ip-address@9.0.5:
     dependencies:
@@ -8708,9 +8716,9 @@ snapshots:
       - supports-color
     optional: true
 
-  re2@1.27.3:
+  re2@1.28.0:
     dependencies:
-      install-artifact-from-github: 1.8.1
+      install-artifact-from-github: 1.8.2
       nan: 2.30.0
       node-gyp: 13.2.0
 
